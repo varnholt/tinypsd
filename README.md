@@ -5,6 +5,8 @@
 A loader for Adobe Photoshop (`.psd`) files in a single C++23 header: layers with their names, bounds, opacity,
 visibility, blend mode and groups, decoded to 8 bit RGBA, plus the merged composite and saved paths.
 
+![Illustrated API overview: a PSD file becomes RGBA pixels, layers and groups, metadata, a composite and saved paths](doc/overview.svg)
+
 - one header, no dependencies beyond the standard library: copy `include/tinypsd/tinypsd.hpp` into your project
 - or use it as a CMake library: `add_subdirectory`, `FetchContent` or `find_package`
 - loads from a file or from memory, e.g. out of an asset archive
